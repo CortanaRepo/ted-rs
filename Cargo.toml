@@ -1,0 +1,3 @@
+[workspace]
+members = ["log-if-err", "unwrap-safe"]
+resolver = "2"

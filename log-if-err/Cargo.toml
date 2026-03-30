@@ -1,0 +1,12 @@
+[package]
+name = "log-if-err"
+version = "0.1.0"
+edition = "2021"
+description = "Drop-in replacements for silent error drops — log at warn/error/debug instead of silently discarding"
+license = "MIT"
+repository = "https://github.com/CortanaRepo/ted-rs"
+keywords = ["error", "logging", "tracing", "result", "macros"]
+categories = ["development-tools::debugging", "rust-patterns"]
+
+[dependencies]
+tracing = "0.1"
