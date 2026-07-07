@@ -1,3 +1,3 @@
 [workspace]
-members = ["log-if-err", "unwrap-safe"]
+members = ["log-if-err", "presence", "unwrap-safe"]
 resolver = "2"
